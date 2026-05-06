@@ -60,7 +60,7 @@ car-dealership/
 ### Крок 1 — Клонуй репозиторій
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/car-dealership.git
+git clone https://github.com/olegwolf008/car-dealership.git
 ```
 
 Помісти папку `car-dealership/` у директорію веб-сервера:
